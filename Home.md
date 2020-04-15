@@ -1,1 +1,1 @@
-Welcome to the steam-runtime wiki! By: MOHAMMED ISRAIL
+Welcome to the steam-runtime wiki!
